@@ -1,10 +1,10 @@
 class Webrain < Formula
   desc "Portable LLM-driven browser-automation & web-scraping MCP server"
   homepage "https://github.com/prokopis3/webrain"
-  url "https://github.com/prokopis3/webrain/releases/download/v0.21.0/webrain-macos-aarch64",
+  url "https://github.com/prokopis3/webrain/releases/download/v0.22.0/webrain-macos-aarch64",
       using: :nounzip
-  sha256 "29b9c8a6a6edc4c878074a702b9b5a7fce549b23ee623a0610fd3aa729cec19d"
-  version "0.21.0"
+  sha256 "1e06d038aa1c221e110e6419f9687675459a64994aa0df3c4eb9cd39c8d870cb"
+  version "0.22.0"
   license "MIT"
 
   def install
